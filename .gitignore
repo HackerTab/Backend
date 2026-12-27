@@ -6,3 +6,5 @@ Express/Advanced/.env.example
 Databases/src/node_modules
 Databases/src/.env.example
 Databases/Mongoose/.env
+REST API/config/.env
+REST API/node_modules
