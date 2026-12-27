@@ -1,3 +1,8 @@
-﻿node_modules/
-.env
-
+﻿Node.js/node_modules
+Node2/node_modules
+Express/Project/node_modules
+Express/Advanced/node_modules
+Express/Advanced/.env.example
+Databases/src/node_modules
+Databases/src/.env.example
+Databases/Mongoose/.env
